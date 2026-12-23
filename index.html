@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Messi's story | Portal Art Room</title>
+<meta name="description" content="The history of Messi from la Masia up until he left barcelona">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700;900&display=swap">
+<style>
+:root{--main:#2F6B4F;--ink:#16231d;--soft:#4c5d55;--bg:#fbfaf6;--card:#ffffff;--line:#e2e6e3}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.7 Inter,system-ui,sans-serif;overflow-x:clip}
+a{color:var(--main)}
+.wrap{max-width:920px;margin:0 auto;padding:0 20px}
+header{background:linear-gradient(140deg,#24543d 0%, var(--main) 60%, #3a8263 100%);color:#fff;padding:52px 0 56px}
+header h1{font-size:clamp(34px,7vw,58px);line-height:1.08;margin:0 0 14px;font-weight:900;letter-spacing:-0.02em}
+header .pitch{font-size:clamp(17px,2.6vw,21px);line-height:1.5;margin:0;max-width:36em;opacity:.96}
+.who{display:flex;flex-wrap:wrap;gap:10px 18px;margin:26px 0 0;padding:0;list-style:none}
+.who li{display:flex;align-items:baseline;gap:8px;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.22);border-radius:10px;padding:9px 14px;font-size:15px}
+.who b{font-weight:700;text-transform:uppercase;letter-spacing:.05em;font-size:11px;opacity:.9}
+main{padding:8px 0 0}
+section{padding:34px 0 38px;border-bottom:1px solid var(--line)}
+section:last-of-type{border-bottom:0}
+h2{font-size:clamp(23px,4.5vw,29px);line-height:1.2;margin:0 0 6px;letter-spacing:-0.015em}
+h3{font-size:17px;margin:0 0 10px;color:var(--main);letter-spacing:.01em}
+.block{padding:20px 0;border-bottom:1px dashed var(--line)}
+.block:last-child{border-bottom:0}
+.block p{margin:0 0 12px}
+.block p:last-child{margin-bottom:0}
+ol.steps{counter-reset:s;list-style:none;padding:0;margin:0;display:grid;gap:14px}
+ol.steps li{counter-increment:s;display:grid;grid-template-columns:44px 1fr;gap:14px;align-items:start;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px}
+ol.steps li::before{content:counter(s);display:grid;place-items:center;width:44px;height:44px;border-radius:50%;background:var(--main);color:#fff;font-weight:700;font-size:19px}
+.go{display:flex;flex-wrap:wrap;gap:26px;align-items:center}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:54px;padding:0 30px;border-radius:999px;background:var(--main);color:#fff;font-weight:700;font-size:19px;text-decoration:none;letter-spacing:.01em}
+.btn:hover{background:#24543d}
+.btn:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+.url{display:block;margin-top:12px;font-size:15px;overflow-wrap:anywhere;color:var(--soft)}
+#qr{width:162px;height:162px;background:#fff;border:1px solid var(--line);border-radius:14px;padding:10px;flex-shrink:0}
+#qr svg,#qr img{width:100%;height:100%;display:block}
+footer{background:#ffffff;border-top:1px solid var(--line);padding:26px 0 40px;color:var(--soft);font-size:14px;line-height:1.6}
+footer p{margin:0;overflow-wrap:anywhere}
+@media(min-width:640px){
+  .who{gap:12px 24px}
+  .who li{font-size:16px}
+}
+</style>
+</head>
+<body>
+<header>
+<div class="wrap">
+<h1>Messi's story</h1>
+<p class="pitch">The history of Messi from la Masia up until he left barcelona</p>
+<ul class="who">
+<li><b>Department</b><span>Foreign Languagesand Applied emerging Technologies</span></li>
+<li><b>Name</b><span>David junior Ronda</span></li>
+<li><b>Student ID</b><span>114120117</span></li>
+</ul>
+</div>
+</header>
+<main class="wrap">
+<section>
+<h2>About my Portal Art Room</h2>
+<div class="block">
+<h3>About the gallery</h3>
+<p>This exhibit follows Lionel Messi from a homesick 13-year-old arriving in Spain to a club icon at FC Barcelona. Its theme centers on quiet resilience, academy craft, and how a small Argentine kid with growth hormone deficiency grew into a record-breaking playmaker.</p>
+<p>It is built to show fans that generational talent still needs patience, support, and a clear footballing home. Rather than only celebrating trophies, the tribute highlights the early hurdles behind his rise.</p>
+</div>
+</section>
+<section>
+<h2>How to use</h2>
+<ol class="steps">
+<li>scan the qr code for to link and see the project</li>
+<li>after scanning you allow to use mic and camera and tap on the floor</li>
+<li>walk on in the building and start clicking</li>
+</ol>
+</section>
+<section>
+<h2>Experience link</h2>
+<div class="go">
+<div>
+<a class="btn" href="https://114120117.github.io/114120117-David-Final-Assignment/" target="_blank" rel="noopener">Start the experience</a>
+<span class="url">https://114120117.github.io/114120117-David-Final-Assignment/</span>
+</div>
+<div id="qr" role="img" aria-label="QR code for the experience link"></div>
+</div>
+</section>
+</main>
+<footer>
+<div class="wrap">
+<p>All historical photographs and match footage of Lionel Messi, La Masia, and FC Barcelona are courtesy of FC Barcelona Archives and Wikimedia Commons (Creative Commons Attribution-ShareAlike 4.0). Background music: "[Track Name]" by [Artist Name], licensed under Creative Commons (CC BY 4.0).</p>
+</div>
+</footer>
+<script src="https://cdn.jsdelivr.net/npm/qrcode-generator@1.4.4/qrcode.js"></script>
+<script>
+(function(){
+  var box=document.getElementById('qr');
+  if(typeof qrcode!=='function'){box.style.display='none';return;}
+  var q=qrcode(0,'M');q.addData('https://114120117.github.io/114120117-David-Final-Assignment/');q.make();
+  box.innerHTML=q.createSvgTag({cellSize:4,margin:0,scalable:true});
+})();
+</script>
+</body>
+</html>
